@@ -4,9 +4,10 @@
     "0.3.0": "Monster Ecology 0.3.0",
     "0.4.0": "Added Sandtide storms, stamina, evasion, the Hunter's Handbook, the Hunter Mannequin and new equipment.",
     "0.4.1": "Reworked the Hunter's Handbook and Sandtide, and improved monster combat and Bow balance.",
-    "0.5.0": "Monster Ecology 0.5.0"
+    "0.5.0": "Monster Ecology 0.5.0",
+    "0.5.1": "Monster Ecology 0.5.1"
   },
   "promos": {
-    "1.21.1-latest": "0.5.0"
+    "1.21.1-latest": "0.5.1"
   }
 }
